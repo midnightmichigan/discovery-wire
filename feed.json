@@ -1,0 +1,169 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "The Discovery Wire",
+ "home_page_url": "https://midnightmichigan.github.io/discovery-wire/",
+ "feed_url": "https://midnightmichigan.github.io/discovery-wire/feed.json",
+ "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
+ "items": [
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/roman-turns-off-a-star.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/roman-turns-off-a-star.html",
+   "title": "NASA's Roman telescope just turned off a star",
+   "summary": "Roman blocked more than 99.9999% of Beta Carinae's light — a rehearsal for photographing older, colder planets than we've ever seen.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/roman-beta-carinae-coronagraph.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/planets-flare-like-stars.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/planets-flare-like-stars.html",
+   "title": "Nobody thought planets could flare. Webb just watched baby worlds do it.",
+   "summary": "In the Orion Nebula Cluster, newborn planets are erupting with star-like flares — and their magnetic fields may dwarf Jupiter's.",
+   "date_published": "2026-12-14T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/planetary-flare-robert-lea.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/grb-261010a-long-burst-merger.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/grb-261010a-long-burst-merger.html",
+   "title": "A six-second gamma-ray burst is breaking the rulebook",
+   "summary": "GRB 261010A lasted long enough to look like a collapsing star — but its rapid flicker looks like two compact objects colliding instead.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/grb-261010a-branded.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-week-ending-dec-13-2026.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-week-ending-dec-13-2026.html",
+   "title": "Earthquake watch: no magnitude 6 anywhere this week — and a 3.4 outside San Francisco out-felt them all",
+   "summary": "The week's largest quake was a 5.9 on a remote ocean ridge. The one people actually reported, 5,488 times, was a magnitude 3.4 near Colma, California.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/colma-ca-dyfi-ciim.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/roman-ten-million-stars-lmc.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/roman-ten-million-stars-lmc.html",
+   "title": "One image, ten million stars — and some of them are blinking",
+   "summary": "NASA's Roman Space Telescope spent 28 hours on the Large Magellanic Cloud and captured 10 to 15 million stars, including variable stars that anchor how we measure the universe.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/roman-lmc-ten-million-stars.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/dead-galaxy-still-holding-gas.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/dead-galaxy-still-holding-gas.html",
+   "title": "The youngest \"dead\" galaxy still has a room full of firewood",
+   "summary": "ALMA found a huge gas reservoir around RUBIES-UDS-QG-z7, a galaxy that stopped forming stars when the universe was just 700 million years old.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/rubies-dead-galaxy-alma.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/mars-odyssey-mission-ends.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/mars-odyssey-mission-ends.html",
+   "title": "After 25 years and 100,000 orbits, Mars Odyssey has gone quiet",
+   "summary": "NASA sent the end-of-mission command on Dec. 7 to the longest-running spacecraft ever to operate around another planet.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/mars-odyssey-sunrise-nasa-jpl.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/venus-minerals-ancient-water.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/venus-minerals-ancient-water.html",
+   "title": "Venus may be keeping receipts of a watery past — in its rocks",
+   "summary": "Sixty days inside NASA's Venus simulation chamber shows the planet's brutal atmosphere may preserve, not erase, mineral evidence of ancient water.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/venus-geer-minerals.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/atlas-higgs-two-muons.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/atlas-higgs-two-muons.html",
+   "title": "One Higgs in 5,000 does this — and physicists just got their clearest look yet",
+   "summary": "ATLAS at CERN reports 4.3-sigma evidence for the Higgs boson decaying into two muons, the closest anyone has come to observing the rare decay that tests how lighter particles get their mass.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/atlas-higgs-dimuon-event.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/roman-carina-billion-pixel.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/roman-carina-billion-pixel.html",
+   "title": "Two million stars, nine hours, one billion pixels",
+   "summary": "NASA's Roman Space Telescope captured the largest high-resolution view ever of the Carina Nebula Complex — a stellar nursery 7,500 light-years away, in a single nine-hour mosaic.",
+   "date_published": "2026-12-12T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/roman-carina-billion-pixel.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/alma-band6v2-first-light.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/alma-band6v2-first-light.html",
+   "title": "The telescope that helped photograph a black hole just got sharper ears",
+   "summary": "ALMA's next-generation Band 6 receiver has detected its first signals from the sky — wider bandwidth, less noise, and fainter cosmic chemistry within reach.",
+   "date_published": "2026-12-12T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/alma-band6v2-receiver.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/moon-rock-patterns-bombardment.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/moon-rock-patterns-bombardment.html",
+   "title": "The Moon's scattered rocks may mark when the asteroid rain finally eased",
+   "summary": "Rocks thin out as lunar lava plains age — then drop sharply on surfaces about 3.5 billion years old. NASA says that bend could be a clue to when heavy bombardment tapered off.",
+   "date_published": "2026-12-12T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/moon-rock-patterns-lro.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/bennu-atp-components.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/bennu-atp-components.html",
+   "title": "Every part of life's energy molecule has now been found in an asteroid — but not life",
+   "summary": "Samples from asteroid Bennu hold triphosphate, the energy-carrying chain at the heart of ATP, plus the carbon-oxygen-phosphorus bonds that form the spine of DNA and RNA. NASA is explicit: that is ingredients, not life.",
+   "date_published": "2026-12-12T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/bennu-atp-components-nasa.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/geminids-peak-dec-13-14.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/geminids-peak-dec-13-14.html",
+   "title": "The strongest meteor shower of the year peaks tomorrow night — and its parent is a mystery",
+   "summary": "The Geminids peak the night of Dec. 13 into Dec. 14, with a crescent Moon setting early and about 50 meteors an hour under dark skies. No telescope needed — just your eyes.",
+   "date_published": "2026-12-12T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/geminids-composite-nasa.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/europa-clipper-earth-infrared.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/europa-clipper-earth-infrared.html",
+   "title": "Europa Clipper looked back at Earth — in heat",
+   "summary": "On its Dec. 3 gravity-assist flyby, NASA's Europa Clipper rehearsed its nine science instruments on the one planet we know — and imaged Earth in infrared at about 25 kilometers per pixel.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/europa-clipper-earth-infrared.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-week-ending-dec-11-2026.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-week-ending-dec-11-2026.html",
+   "title": "Earthquake watch: the week's biggest quake hit the middle of the ocean. The one people felt was in Alaska.",
+   "summary": "A magnitude 6.1 on the southern East Pacific Rise topped the week, but a shallow 5.2 near Minto, Alaska drew nearly 1,300 felt reports.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/minto-alaska-dyfi-ciim.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/bepicolombo-two-orbiters-mercury.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/bepicolombo-two-orbiters-mercury.html",
+   "title": "One spacecraft arrived at Mercury. Now there are two.",
+   "summary": "After eight years travelling as a single stacked spacecraft, ESA/JAXA's BepiColombo has separated into two independent orbiters at Mercury — the first mission ever to orbit the innermost planet with two spacecraft at once.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/bepicolombo-mercury-first-image.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/imap-filament-solar-system-edge.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/imap-filament-solar-system-edge.html",
+   "title": "A wispy filament is rippling along the edge of our solar system",
+   "summary": "Six months into its mission, NASA's IMAP has found a predicted-but-never-seen filament at the heliosphere's edge — the first evidence of vortices scalloping the bubble that shields us.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/imap-filament-nasa-svs.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/record-black-hole-pair.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/record-black-hole-pair.html",
+   "title": "Two supermassive black holes, 570 light-years apart, in the young universe",
+   "summary": "NASA's Chandra has confirmed the tightest pair of supermassive black holes ever seen when the universe was about 2 billion years old — two growing giants in MG B2016+112, separated by only about 570 light-years.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/mg-b2016-black-hole-pair.jpg"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/roman-dwarf-galaxy-ten-minutes.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/roman-dwarf-galaxy-ten-minutes.html",
+   "title": "She opened Roman's first image. Ten minutes later, she'd found a new galaxy",
+   "summary": "Astronomer Rachael Beaton spotted a previously unknown dwarf galaxy within about ten minutes of opening NASA's Roman Space Telescope first images — before the telescope has even started its science mission.",
+   "date_published": "2026-12-11T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/roman-fornax-a.jpg"
+  }
+ ]
+}
