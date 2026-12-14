@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/about.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/archive.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/tip.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/contact.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/about.html</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/archive.html</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/tip.html</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/contact.html</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/planets-flare-like-stars.html</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/planetary-flare-robert-lea.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/grb-261010a-long-burst-merger.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/grb-261010a-branded.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-week-ending-dec-13-2026.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/colma-ca-dyfi-ciim.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/roman-ten-million-stars-lmc.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/roman-lmc-ten-million-stars.jpg</image:loc></image:image></url>
