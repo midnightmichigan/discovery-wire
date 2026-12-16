@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/about.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/archive.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/tip.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/contact.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/about.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/archive.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/tip.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/contact.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/lone-ranger-dinosaur-trackway.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/lone-ranger-trackway-romilio.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/vividavenatrix-short-armed-dinosaur.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/vividavenatrix-reconstruction.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/miipuvuchi-shrew-colorado.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/miipuvuchi-shrew-skull.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/giant-scorpion-before-trees.html</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/praearcturus-gigas-nhm.jpg</image:loc></image:image></url>
