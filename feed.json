@@ -6,6 +6,14 @@
  "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/hubble-supernova-2023ono.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/hubble-supernova-2023ono.html",
+   "title": "Hubble caught an exploding star — and it's a ruler for the universe",
+   "summary": "A small blue dot below an edge-on galaxy is supernova 2023ONO, one of 100 exploding stars Hubble is watching to sharpen how we measure cosmic expansion.",
+   "date_published": "2026-12-16T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/hubble-supernova-2023ono-eso480.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/discovery-wire/articles/pristine-galaxy-ump-dla-1.html",
    "url": "https://midnightmichigan.github.io/discovery-wire/articles/pristine-galaxy-ump-dla-1.html",
    "title": "Astronomers found a galaxy so pristine that ordinary stars can't form in it",
@@ -156,14 +164,6 @@
    "summary": "The week's largest quake was a 5.9 on a remote ocean ridge. The one people actually reported, 5,488 times, was a magnitude 3.4 near Colma, California.",
    "date_published": "2026-12-13T12:00:00Z",
    "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/colma-ca-dyfi-ciim.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/discovery-wire/articles/roman-ten-million-stars-lmc.html",
-   "url": "https://midnightmichigan.github.io/discovery-wire/articles/roman-ten-million-stars-lmc.html",
-   "title": "One image, ten million stars — and some of them are blinking",
-   "summary": "NASA's Roman Space Telescope spent 28 hours on the Large Magellanic Cloud and captured 10 to 15 million stars, including variable stars that anchor how we measure the universe.",
-   "date_published": "2026-12-13T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/roman-lmc-ten-million-stars.jpg"
   }
  ]
 }
