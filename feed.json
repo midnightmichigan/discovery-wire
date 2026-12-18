@@ -6,6 +6,14 @@
  "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/hera-closest-view-didymos.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/hera-closest-view-didymos.html",
+   "title": "Hera just got its closest look yet at the asteroids humans rearranged",
+   "summary": "ESA's Hera spacecraft photographed Didymos and Dimorphos from about 17 kilometres away — its most detailed view yet of the pair NASA's DART probe struck in 2022.",
+   "date_published": "2026-12-18T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/hera-didymos-dec13-2026.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/discovery-wire/articles/geonet-false-earthquake-alert-kaikoura.html",
    "url": "https://midnightmichigan.github.io/discovery-wire/articles/geonet-false-earthquake-alert-kaikoura.html",
    "title": "The Magnitude 6.5 Earthquake That Never Happened",
@@ -156,14 +164,6 @@
    "summary": "Simulations of 4.5 billion years suggest a hypothetical Planet X2 — 1.5 to 2 Earth masses, never closer than 200 AU — could explain some of the outer Solar System's strangest orbits. Nobody has seen it.",
    "date_published": "2026-12-14T12:00:00Z",
    "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/planet-x2-branded.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/discovery-wire/articles/roman-turns-off-a-star.html",
-   "url": "https://midnightmichigan.github.io/discovery-wire/articles/roman-turns-off-a-star.html",
-   "title": "NASA's Roman telescope just turned off a star",
-   "summary": "Roman blocked more than 99.9999% of Beta Carinae's light — a rehearsal for photographing older, colder planets than we've ever seen.",
-   "date_published": "2026-12-14T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/roman-beta-carinae-coronagraph.jpg"
   }
  ]
 }
