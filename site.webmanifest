@@ -1,0 +1,19 @@
+{
+ "name": "The Discovery Wire",
+ "short_name": "Discovery Wire",
+ "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#0b3d5c",
+ "theme_color": "#0b3d5c",
+ "lang": "en-US",
+ "icons": [
+  {
+   "src": "assets/img/loxsat-rocketlab.jpg",
+   "type": "image/jpeg",
+   "purpose": "any",
+   "sizes": "1150x1380"
+  }
+ ]
+}
