@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/voyager-light-day-branded.jpg",
+   "src": "assets/img/hera-boulders-hyperscout.jpg",
    "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "1920x1280"
+   "sizes": "820x435"
   }
  ]
 }
