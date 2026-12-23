@@ -6,6 +6,14 @@
  "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/early-dead-galaxies-minerva.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/early-dead-galaxies-minerva.html",
+   "title": "Two massive galaxies had already retired less than a billion years after the Big Bang",
+   "summary": "JWST medium-band imaging found two massive galaxies that had largely stopped forming stars when the universe was under a billion years old — tripling the known count in the surveyed fields.",
+   "date_published": "2026-12-23T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/minerva-quiescent-galaxies.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/discovery-wire/articles/lagoon-nebula-temperature-map.html",
    "url": "https://midnightmichigan.github.io/discovery-wire/articles/lagoon-nebula-temperature-map.html",
    "title": "For nearly a century, two ways of reading a nebula disagreed. A new map shows why",
@@ -156,14 +164,6 @@
    "summary": "Webb found Hebe, a pristine galaxy seen when the cosmos was 440 million years old, likely brimming with Population III stars — the first generation, made only of hydrogen and helium.",
    "date_published": "2026-12-18T12:00:00Z",
    "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/hebe-gn-z11-webb.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/discovery-wire/articles/ligo-490-gravitational-wave-signals.html",
-   "url": "https://midnightmichigan.github.io/discovery-wire/articles/ligo-490-gravitational-wave-signals.html",
-   "title": "We have now heard 490 collisions ripple through space-time",
-   "summary": "LIGO, Virgo and KAGRA added 100 new gravitational-wave events, bringing the total to 490 — including black holes too heavy to be born from a single star.",
-   "date_published": "2026-12-18T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/ligo-black-hole-merger-knox.jpg"
   }
  ]
 }
