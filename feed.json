@@ -6,6 +6,14 @@
  "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/methane-enzyme-active-snapshot.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/methane-enzyme-active-snapshot.html",
+   "title": "Green Crystals at 3 A.M.: The Methane Enzyme Finally Caught Alive",
+   "summary": "After nearly four decades, researchers captured the first atomic snapshot of methyl-coenzyme M reductase — the enzyme behind most of Earth's biological methane — in its active state.",
+   "date_published": "2026-12-24T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/methane-enzyme-mcr-ohmer.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/discovery-wire/articles/star-siphons-planet-atmosphere.html",
    "url": "https://midnightmichigan.github.io/discovery-wire/articles/star-siphons-planet-atmosphere.html",
    "title": "A Star Is Siphoning Its Planet's Atmosphere — and Hubble Caught It",
@@ -156,14 +164,6 @@
    "summary": "An accidental discovery at Aarhus University turned a failed control experiment into an enzymatic nose that lights up when intact influenza particles are present.",
    "date_published": "2026-12-20T12:00:00Z",
    "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/flu-airborne-signal-andersen.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/discovery-wire/articles/dragonfly-drags-titan.html",
-   "url": "https://midnightmichigan.github.io/discovery-wire/articles/dragonfly-drags-titan.html",
-   "title": "Titan is so cold, Dragonfly's newest instrument can skip its refrigerator",
-   "summary": "NASA's Dragonfly rotorcraft just received DraGNS, an instrument that will read Titan's surface element by element — cooled for free by Titan's own minus-290-degree cold.",
-   "date_published": "2026-12-20T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/dragonfly-drags-branded.jpg"
   }
  ]
 }
