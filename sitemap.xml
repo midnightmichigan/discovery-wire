@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/about.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/archive.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/tip.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/contact.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/about.html</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/archive.html</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/tip.html</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/contact.html</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/designed-proteins-grow-minerals.html</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/protein-scaffolds-mineral-rossi.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/bazaar-proto-cluster-galaxy.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/bazaar-proto-bcg-pan.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/methane-enzyme-active-snapshot.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/methane-enzyme-mcr-ohmer.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/star-siphons-planet-atmosphere.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/ds-tucanae-magnetic-siphoning-nasa.jpg</image:loc></image:image></url>
