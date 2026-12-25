@@ -6,6 +6,14 @@
  "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/early-galaxies-star-factories.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/early-galaxies-star-factories.html",
+   "title": "Two galaxies in the first billion years were building stars 1,000 times faster than the Milky Way",
+   "summary": "AzTECC63 and S2COS-84, seen when the universe was under a billion years old, are forming stars at roughly 1,000 and 2,300 solar masses a year — and may burn through their gas in 40 to 60 million years.",
+   "date_published": "2026-12-25T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/aztecc63-alma-noema-jin.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/discovery-wire/articles/toxoplasma-protein-dimmer-switch.html",
    "url": "https://midnightmichigan.github.io/discovery-wire/articles/toxoplasma-protein-dimmer-switch.html",
    "title": "A parasite turned the protein brake into a dimmer switch",
@@ -156,14 +164,6 @@
    "summary": "A new LOFAR survey has released more than 4,000 high-resolution radio images, revealing black-hole jets and distant galaxies in detail astronomers could not see before.",
    "date_published": "2026-12-21T12:00:00Z",
    "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/lotss-hr-radio-sources.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/discovery-wire/articles/punch-solar-storm-timing.html",
-   "url": "https://midnightmichigan.github.io/discovery-wire/articles/punch-solar-storm-timing.html",
-   "title": "Four Suitcase Satellites Timed a Solar Storm to Within 30 Minutes",
-   "summary": "NASA's PUNCH mission watched a coronal mass ejection all the way to Earth and locked onto its arrival time eight hours early — within about 30 minutes of impact.",
-   "date_published": "2026-12-21T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/punch-solar-storm-nasa-swri.jpg"
   }
  ]
 }
