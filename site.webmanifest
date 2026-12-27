@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/iss-spacewalk103-menon-kutryk-nasa.jpg",
+   "src": "assets/img/moon-supernova-apollo12-bean.jpg",
    "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "800x450"
+   "sizes": "1500x1479"
   }
  ]
 }
