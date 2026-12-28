@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/red-eyes-little-red-dots.jpg",
+   "src": "assets/img/ngc602-webb-miri.jpg",
    "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "800x530"
+   "sizes": "1280x840"
   }
  ]
 }
