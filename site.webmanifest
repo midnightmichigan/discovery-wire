@@ -10,10 +10,10 @@
  "lang": "en-US",
  "icons": [
   {
-   "src": "assets/img/solar-orbiter-venus-flyby-esa.jpg",
+   "src": "assets/img/iss-sept2024-nasa.jpg",
    "type": "image/jpeg",
    "purpose": "any",
-   "sizes": "820x461"
+   "sizes": "800x530"
   }
  ]
 }
