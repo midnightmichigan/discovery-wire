@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/about.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/archive.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/tip.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://midnightmichigan.github.io/discovery-wire/contact.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/about.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/archive.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/tip.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/contact.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/solar-orbiter-venus-flyby.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/solar-orbiter-venus-flyby-esa.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/layered-superconductor-extreme-magnetic-fields.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/layered-superconductor-ba6ta11s28.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-tonga-m53.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/tonga-m53-quake-map.jpg</image:loc></image:image></url>
   <url><loc>https://midnightmichigan.github.io/discovery-wire/articles/uranus-rings-moons-webb.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://midnightmichigan.github.io/discovery-wire/assets/img/uranus-rings-moons-webb.jpg</image:loc></image:image></url>
