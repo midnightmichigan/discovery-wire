@@ -6,6 +6,14 @@
  "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/hd4113-ab-backward-planet-kozai.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/hd4113-ab-backward-planet-kozai.html",
+   "title": "A giant planet is orbiting backward — and rocking in a resonance never caught before",
+   "summary": "Gaia data show HD 4113 Ab circling opposite its brown-dwarf companion, the first exoplanet known to librate in the Kozai resonance.",
+   "date_published": "2027-01-01T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/hd4113-kozai-figure.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/discovery-wire/articles/ennomos-carbonates-jupiter-trojan.html",
    "url": "https://midnightmichigan.github.io/discovery-wire/articles/ennomos-carbonates-jupiter-trojan.html",
    "title": "Webb found minerals only water makes, on an asteroid sharing Jupiter's orbit",
@@ -156,14 +164,6 @@
    "summary": "A class of carbon-ring molecules previously seen only in cold, dark clouds may also exist in the hot Jewel Bug Nebula — the first plausible infrared detection of its kind, from two companion papers.",
    "date_published": "2026-12-28T12:00:00Z",
    "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/jewel-bug-cn-pah.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/discovery-wire/articles/ngc602-hidden-stars-webb.html",
-   "url": "https://midnightmichigan.github.io/discovery-wire/articles/ngc602-hidden-stars-webb.html",
-   "title": "Webb finds baby stars hiding inside a bubble blown by their older siblings",
-   "summary": "Webb's final Picture of the Month for 2026 looks into NGC 602 in the Small Magellanic Cloud, where mid-infrared light pierces dust to reveal hundreds of young stars — and a possible protocluster where a 46-solar-mass giant used to dominate the view.",
-   "date_published": "2026-12-28T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/ngc602-webb-miri.jpg"
   }
  ]
 }
