@@ -6,6 +6,14 @@
  "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/galaxies-in-space-apod-jan2-2027.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/galaxies-in-space-apod-jan2-2027.html",
+   "title": "Three galaxies in one frame, shot through a spacecraft window",
+   "summary": "NASA's Astronomy Picture of the Day for January 2, 2027 is astronaut Don Pettit's long-exposure view from the space station — the Milky Way, both Magellanic Clouds, and the Southern Cross above a motion-blurred Earth.",
+   "date_published": "2027-01-02T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/apod-galaxies-in-space-jan2-2027.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-southwest-indian-ridge-jan2-2027.html",
    "url": "https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-southwest-indian-ridge-jan2-2027.html",
    "title": "Earthquake watch: three quakes on one undersea ridge open January 2",
@@ -156,14 +164,6 @@
    "summary": "NASA's Anil Menon and CSA's Joshua Kutryk spent 6 hours 27 minutes outside the station on Dec. 29 connecting the spare pump — and cooling Loop B is running normally again.",
    "date_published": "2026-12-30T12:00:00Z",
    "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/iss-sept2024-nasa.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/discovery-wire/articles/solar-orbiter-venus-flyby.html",
-   "url": "https://midnightmichigan.github.io/discovery-wire/articles/solar-orbiter-venus-flyby.html",
-   "title": "Venus just tilted a spacecraft toward the Sun's poles",
-   "summary": "On Christmas Eve, ESA/NASA's Solar Orbiter swung about 950 km above Venus and let gravity bend its orbit from roughly 17 degrees to 24 degrees — a higher perch for watching the Sun's polar regions.",
-   "date_published": "2026-12-30T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/solar-orbiter-venus-flyby-esa.jpg"
   }
  ]
 }
