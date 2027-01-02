@@ -6,6 +6,14 @@
  "description": "Science, decoded — the experiments, the instruments, and the questions nobody has answered yet.",
  "items": [
   {
+   "id": "https://midnightmichigan.github.io/discovery-wire/articles/qumran-cryptic-b-code.html",
+   "url": "https://midnightmichigan.github.io/discovery-wire/articles/qumran-cryptic-b-code.html",
+   "title": "One five-letter word may have cracked a Dead Sea Scrolls secret code",
+   "summary": "Qumran Cryptic B resisted decipherment because only two manuscripts and a few fragments survive. A proposed key starts with the word \"Israel\" — plausible, experts say, but not yet certain.",
+   "date_published": "2027-01-01T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/qumran-cryptic-b-israel.jpg"
+  },
+  {
    "id": "https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-tonga-m52-jan1-2027.html",
    "url": "https://midnightmichigan.github.io/discovery-wire/articles/earthquake-watch-tonga-m52-jan1-2027.html",
    "title": "Earthquake watch: New Year's Day opens with a magnitude 5.2 near Tonga",
@@ -156,14 +164,6 @@
    "summary": "NASA's Astronomy Picture of the Day for Dec. 29, 2026 is a James Webb infrared portrait of Uranus — vertical rings, nine of its twenty-nine moons, and a reminder that orbits keep better promises than lovers.",
    "date_published": "2026-12-29T12:00:00Z",
    "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/uranus-rings-moons-webb.jpg"
-  },
-  {
-   "id": "https://midnightmichigan.github.io/discovery-wire/articles/artemis-iii-short-stack-pad-39b.html",
-   "url": "https://midnightmichigan.github.io/discovery-wire/articles/artemis-iii-short-stack-pad-39b.html",
-   "title": "A 212-foot rocket with no capsule just spent 10 hours crawling to its launch pad",
-   "summary": "NASA's Artemis III SLS \"short stack\" — core stage and boosters, no upper stage or Orion — arrived at Launch Pad 39B on Dec. 28 ahead of a Jan. 6 tanking test of redesigned hydrogen fuel connections.",
-   "date_published": "2026-12-28T12:00:00Z",
-   "image": "https://midnightmichigan.github.io/discovery-wire/assets/img/artemis-iii-short-stack-vab-nasa.jpg"
   }
  ]
 }
